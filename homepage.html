@@ -84,6 +84,16 @@
     gap: 15px;
    }
    
+   @media (max-width:400px){
+    body{
+     display: flex;
+     flex-direction: column;
+    }
+    main{order: 1;}
+    #left{order: 2;}
+    #right{order: 3;}
+   }
+   
    /* CENTER */
    main{
     position: relative;
@@ -395,15 +405,18 @@
     border: double #8A0E02 5px;
     border-right: hidden;
    }
-   #cliques{
+   .cliques{
     display: flex;
     flex-wrap: wrap;
     text-align: center;
     gap: 1px;
     width: 210px;
    }
-   #cliques a, #cliques img{
+   .cliques a, .cliques img{
     height: fit-content;
+   }
+   .pending{
+    opacity: 70%;
    }
    #text{
     text-align: center;
@@ -415,6 +428,7 @@
     position: fixed;
     bottom: 0;
     left: 5px;
+    z-index: 100;
    }
    #glenplayer02{
    position: relative;
@@ -664,9 +678,6 @@
      <script type="text/javascript" src="https://first-sound.moe/divaring/divaring-variables.js"></script>
      <script type="text/javascript" src="https://first-sound.moe/divaring/divaring-widget.js"></script>
     </div>
-    <h3>Rhythm heaven ring</h3>
-     <div id="heaven" aria-hidden="true"><script src="http://maddycha.com/rhythm-ring/js/rhythmring.js" type="text/javascript"></script></div>
-     ?
     <h3>Transmasc ring</h3>
      <link rel="stylesheet" href="https://goooby.neocities.org/onionring.css" aria-hidden="true">
      <div id="transmasc_ring" aria-hidden="true">
@@ -707,23 +718,31 @@
      </div>
     <h3>transing the internet ring</h3>
     <script src="https://transring.neocities.org/ring.js" data-widget="cloud"></script>
+     <br/><br/><h3 style="color: #b0afa6;">No longer maintained (rip):</h3>
+    <h3>Rhythm heaven ring</h3>
+     <div id="heaven" aria-hidden="true"><script src="http://maddycha.com/rhythm-ring/js/rhythmring.js" type="text/javascript"></script></div>
+     <a target="_blank" href="https://maddycha.com/rhythm-ring/">?</a>
    </section>
    <section id="fanlists" aria-hidden="true">
     <!-- fanlists -->
-     <div id="cliques">
-     <a target="_blank" href="https://cliques.shadow-lord.com/cats/list.php"><img src="fanlist/cat.png" style="height: 50px;"></a> <!-- didn't apply properly -->
-     <a target="_blank" href="https://hotchocolate.i-heart-you.net/"><img src="fanlist/hotchoco.gif"></a> <!-- didn't apply properly, owner contacted -->
-     <a target="_blank" href="https://fanique.altervista.org/emoticons/list.php"><img src="fanlist/smile.png"></a> <!-- didn't apply properly, owner exmailed -->
+    <div class="cliques">
      <a target="_blank" href="https://fanlistings.melankorin.net/vocaloid/"><img src="fanlist/gumi.png"></a>
      <a target="_blank" href="https://fanlistings.melankorin.net/vocaloid/"><img src="fanlist/teto.png"></a>
-     <a target="_blank" href="http://imaginary.nu/tails/"><img src="fanlist/tails.gif"></a> <!-- didn't apply properly, no idea how to fix it -->
-     <a target="_blank" href="http://hellokitty.ravenbeauty.net/mymelody"><img src="fanlist/melody.png"></a> <!--pending application -->
      <a target="_blank" href="http://hellokitty.ravenbeauty.net/kuromi/"><img src="fanlist/kuromi.png"></a>
      <a target="_blank" href="http://sakura.nu/doki/index.php"><img src="fanlist/natsuki.png"></a>
-     <a target="_blank" href="https://silent.am/playlists/about.php"><img src="fanlist/playlists.png"></a> <!-- website is gone?? -->
-     <a target="_blank" href="https://eien-melody.net/mulan/index.php"><img src="fanlist/mulan.png"></a> <!-- pending application -->
-     <a target="_blank" href="https://coool.neocities.org/rv/"><img src="fanlist/rv.png"></a> <!-- pending -->
-     <a target="_blank" href="https://www.marheavenj.net/rui/"><img src="fanlist/rui.jpg"></a> <!-- pending application -->
+     <a target="_blank" href="https://eien-melody.net/mulan/index.php"><img src="fanlist/mulan.png"></a>
+    </div>
+    <p style="letter-spacing: -2px; color: rgba(138, 14, 2, 0.37);">~~~~~~~~~~~~~~~~~~~~~~~</p>
+    <small>pending</small>
+    <div class="cliques">
+     <a target="_blank" href="https://cliques.shadow-lord.com/cats/list.php"><img src="fanlist/cat.png" style="height: 50px;" class="pending"></a> <!-- didn't apply properly -->
+     <a target="_blank" href="https://hotchocolate.i-heart-you.net/"><img src="fanlist/hotchoco.gif" class="pending"></a> <!-- didn't apply properly, owner contacted -->
+     <a target="_blank" href="https://fanique.altervista.org/emoticons/list.php"><img src="fanlist/smile.png" class="pending"></a> <!-- didn't apply properly, owner contacted -->
+     <a target="_blank" href="http://imaginary.nu/tails/"><img src="fanlist/tails.gif" class="pending"></a> <!-- didn't apply properly, no idea how to fix it -->
+     <a target="_blank" href="http://hellokitty.ravenbeauty.net/mymelody"><img src="fanlist/melody.png" class="pending"></a> <!--pending application -->
+     <a target="_blank" href="https://silent.am/playlists/about.php"><img src="fanlist/playlists.png" class="pending"></a> <!-- no longer maintained? -->
+     <a target="_blank" href="https://coool.neocities.org/rv/"><img src="fanlist/rv.png" class="pending"></a> <!-- no longer maintained -->
+     <a target="_blank" href="https://www.marheavenj.net/rui/"><img src="fanlist/rui.jpg" class="pending"></a> <!-- pending application -->
     </div>
      <p style="letter-spacing: -2px; color: rgba(138, 14, 2, 0.37);">~~~~~~~~~~~~~~~~~~~~~~~</p>
     <div id="text">
